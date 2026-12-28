@@ -1,42 +1,42 @@
-<h1 align="center">Hi 👋, I'm Hasnain Iqbal</h1>
-<h3 align="center">A Passionate Mern-Stack Developer from Karachi Pakistan.</h3>
+# Hi 👋, I'm Hasnain Pali
 
-<p > <img src="https://komarev.com/ghpvc/?username=Hasnainpali&label=Profile%20views&color=0e75b6&style=flat" alt="Hasnainpali" />
-<img src="https://wakatime.com/badge/user/87fb0d2d-4c33-4ac7-b18c-7212f14aa734.svg" alt="Hasnainpali" /> </p>
+### Frontend Developer | React.js & Next.js | Karachi, Pakistan
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Hasnainpali" alt="Hasnainpali" /></a> </p>
+I'm a Frontend Developer with **2.5+ years of experience** building modern, responsive, and user-friendly web applications. I enjoy creating clean interfaces, reusable components, and scalable frontend solutions.
 
-- 🌱 I’m currently learning *JavaScript and React*
+### 👨‍💻 About Me
 
-- 📫 How to reach me *hasninpali321@gmail.com*
+- 💼 Working as a Frontend Developer.
+- ⚛️ Experienced in React.js and Next.js.
+- 🎨 Focused on responsive UI and reusable components.
+- 🔗 Experienced in REST API integration and state management.
+- 🌱 Always learning and improving my development skills.
+- 📍 Based in Karachi, Pakistan.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/hasnain-frontend-developer/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Hasnainpali" height="30" width="40" /></a>
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="#" height="30" width="40" /></a>
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Hasnainpali" height="30" width="40" /></a>
-</p>
+### 🛠️ Tech Stack & Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+**Frontend Development**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Hasnainpali&show_icons=true&locale=en&layout=compact" alt="Hasnainpali" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Hasnainpali&show_icons=true&locale=en" alt="Hasnainpali" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Hasnainpali&" alt="Hasnainpali" /></p>
+**UI Libraries & State Management**
 
-<!--
-*MuhammadSaad25/MuhammadSaad25* is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools & Other Technologies**
+
+
+
+### 🤝 Connect With Me
+
+\<p align="left"> \<a href="[https://www.linkedin.com/in/hasnain-pali/](https://www.linkedin.com/in/hasnain-pali/)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn"/> \</a> \<a href="[https://hasnainiqbal.vercel.app/](https://hasnainiqbal.vercel.app/)" target="\_blank"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)" height="28" alt="Portfolio"/> \</a> \<a href="mailto\:hasninpali321\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge)" height="28" alt="Email"/> \</a> \</p>
+
+### 📊 GitHub Statistics
+
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=Hasnainpali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Hasnainpali\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" alt="GitHub Stats"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hasnainpali&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hasnainpali\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Hasnainpali&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Hasnainpali\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
+
+---
+
+\<p align="center">   \<i>Building, learning, and improving one project at a time. 🚀\</i> \</p>
